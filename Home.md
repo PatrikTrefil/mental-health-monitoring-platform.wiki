@@ -1,1 +1,1 @@
-Welcome to the mental-health-web-app wiki!
+Vítejte na wiki repozitáře mental-health-web-app!
