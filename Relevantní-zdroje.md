@@ -1,0 +1,1 @@
+- [Quenza](https://quenza.com/) - velmi podobné této aplikaci, ale bez aspektu sběru dat a cílení na prevenci kriminality
