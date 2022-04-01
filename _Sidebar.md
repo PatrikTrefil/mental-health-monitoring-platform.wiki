@@ -6,4 +6,5 @@
 
 ## Ostatní
 
+- [[Pravidla repozitáře]]
 - [[Relevantní zdroje]]
