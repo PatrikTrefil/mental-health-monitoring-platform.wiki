@@ -13,6 +13,10 @@
 - Zadavatel/správce dotazníků může zadávat dotazníky a úkoly konkrétnímu uživateli, nastavit frekvenci opakování a nastavit start/deadline.
   - Start je čas, kdy lze dotazník nejdříve vyplnit.
   - Deadline je čas, kdy lze dotazník nejpozději vyplnit.
+  - Dotazník se skládá z otázek, které mohou příjmat odpovědi těchto typů:
+    - text
+    - více možností (možno zvolit právě jeden)
+    - více možností (možno zaškrtnou libovolný počet)
 - Správce dotazníků je schopen vytvářet, mazat dotazníky a způsoby vyhodnocení (_v dotazníku lze upravit pouze otázky a upravit text již existujících odpovědí, ale nelze přidávat/odebírat otázky a upravit způsob výpočtu skóre - slouží pouze pro opravy/objasnění otázek_).
   - Při tvorbě dotazníku je možno nastavit automaticky počítané metriky pomocí vzorce (např. otazka1 + otazka2 - otazka 4, kde otazka1, otazka2 a otazka4 jsou výsledky příslušných otázek).
 - Uživatel může v aplikaci vypracovat dotazníky a úkoly, které mu byly přiděleny správcem/zadavatelem dotazníků.
