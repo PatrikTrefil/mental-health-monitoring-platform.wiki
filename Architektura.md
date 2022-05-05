@@ -1,0 +1,1 @@
+![Architektura](./architektura.drawio)

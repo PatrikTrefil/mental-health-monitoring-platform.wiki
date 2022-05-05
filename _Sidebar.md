@@ -3,6 +3,7 @@
 ## Technická dokumentace
 
 - [[Tech stack]]
+- [[Architektura]]
 
 ## Schůzky
 
