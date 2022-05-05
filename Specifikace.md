@@ -17,6 +17,7 @@
     - text
     - více možností (možno zvolit právě jeden)
     - více možností (možno zaškrtnou libovolný počet)
+  - u každé otázky je možno nastavit podmíněné zobrazení, tj. otázka se uživateli zobrazí pokud je splněna podmínka definovaná správcem dotazníku při vytvoření.
 - Správce dotazníků je schopen vytvářet, mazat dotazníky a způsoby vyhodnocení (_v dotazníku lze upravit pouze otázky a upravit text již existujících odpovědí, ale nelze přidávat/odebírat otázky a upravit způsob výpočtu skóre - slouží pouze pro opravy/objasnění otázek_).
   - Při tvorbě dotazníku je možno nastavit automaticky počítané metriky pomocí vzorce (např. otazka1 + otazka2 - otazka 4, kde otazka1, otazka2 a otazka4 jsou výsledky příslušných otázek).
 - Uživatel může v aplikaci vypracovat dotazníky a úkoly, které mu byly přiděleny správcem/zadavatelem dotazníků.
