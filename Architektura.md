@@ -1,1 +1,1 @@
-![Architektura](./architektura.drawio)
+[Diagram](./architektura.drawio)
