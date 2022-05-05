@@ -2,6 +2,7 @@
 
 ## Technická dokumentace
 
+- [[Specifikace]]
 - [[Tech stack]]
 - [[Architektura]]
 
