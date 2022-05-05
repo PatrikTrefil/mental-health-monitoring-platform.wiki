@@ -1,1 +1,1 @@
-[Diagram](./architektura.drawio)
+![Diagram](./architektura.drawio.svg)
