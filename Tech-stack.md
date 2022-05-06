@@ -22,7 +22,8 @@ nároky na programátory, kteří budou aplikaci v budoucnu rozšiřovat.
 - **NodeJS**
 - **ExpressJS**
 - **Docker**
-- **PostgreSQL** (Relační databáze je vhodná pro naše účely. Navíc jsou relační databáze a SQL populárnější než ostatní typy databází a jejich dotazovací jazyky.)
 - **[KeyCloak](https://www.keycloak.org/)** (management uživatelů)
+- **PostgreSQL** ([KeyCloak vyžaduje relační databázi](https://www.keycloak.org/server/db) pro ukládání dat o uživatelích)
+- **Document DB/file system???** (Ukládání dat o dotaznících)
 - **[express-session](https://www.npmjs.com/package/express-session)** (session management)
 - **nginx**
