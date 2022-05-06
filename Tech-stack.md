@@ -27,3 +27,4 @@ nároky na programátory, kteří budou aplikaci v budoucnu rozšiřovat.
 - **Document DB/file system???** (Ukládání dat o dotaznících)
 - **[express-session](https://www.npmjs.com/package/express-session)** (session management)
 - **nginx**
+- **[pm2](https://www.npmjs.com/package/pm2)** (NodeJS process manager, monitoring)
