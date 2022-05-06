@@ -5,8 +5,6 @@ v budoucnu rozšiřovat, je pravděpodobně budou znát. Zároveň také chceme
 co nejméně komplikovat workflow a deployment, abychom zbytečně nezvyšovali
 nároky na programátory, kteří budou aplikaci v budoucnu rozšiřovat.
 
-Aplikace nebude náročná na výkon, proto si vystačíme s client-side renderingem.
-
 ## Frontend
 
 - **HTML**
