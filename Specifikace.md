@@ -1,4 +1,7 @@
-# Specifikace
+---
+title: Specifikace
+geometry: margin=2cm
+---
 
 ## Skupiny uživatelů
 
