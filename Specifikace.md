@@ -50,7 +50,7 @@
 - sledování jak dlouho trvalo odpovědět na konkrétní otázku, kdy uživatel dotazník vyplnil, počet změn odpovědí
 - e-mail upozornění na nové úkoly, na nesplněné úkoly - push notifikace v prohlížeči na nové úkoly, na nesplněné úkoly
 - chat mezi terapeutem a uživatelem
-- interaktivní cvičení
+- rozšíření již vystavěné infrastruktury pro zadávání dotazníků pro zadávání cvičení (např. přečíst článek, zhlédnout video nebo vypracovat interaktivní cvičení)
 
 ## Nefunkční požadavky
 
