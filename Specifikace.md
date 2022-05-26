@@ -1,8 +1,3 @@
----
-title: Specifikace
-geometry: margin=2cm
----
-
 ## Skupiny uživatelů
 
 - Uživatel = pacient/klient
