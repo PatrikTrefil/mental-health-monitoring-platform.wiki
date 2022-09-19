@@ -25,7 +25,7 @@ nároky na programátory, kteří budou aplikaci v budoucnu rozšiřovat.
 - **Docker**
 - **[KeyCloak](https://www.keycloak.org/)** (management uživatelů)
 - **PostgreSQL** ([KeyCloak vyžaduje relační databázi](https://www.keycloak.org/server/db) pro ukládání dat o uživatelích)
-- **Document DB/file system???** (Ukládání dat o dotaznících)
+- **file system** (Ukládání dat o dotaznících)
 - **[express-session](https://www.npmjs.com/package/express-session)** (session management)
 - **nginx**
 - **[pm2](https://www.npmjs.com/package/pm2)** (NodeJS process manager, monitoring)
