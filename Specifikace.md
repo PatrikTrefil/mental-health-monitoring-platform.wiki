@@ -30,8 +30,6 @@
 - Aplikace bude pouze v Českém jazyce, ale bude připravena na internacionalizaci.
 - Uživatel v systému vystupuje pod ID, které je náhodně vygenerováno.
 
-<!-- TODO: jake mnozstvi dat ma system zvladat -->
-
 ### Viditelnost vyhodnocení dotazníků
 
 - Uživatel je schopen vidět vyhodnocení svých dotazníků, u kterých to správce/zadavatel dovolil.
