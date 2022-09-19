@@ -14,6 +14,7 @@ nároky na programátory, kteří budou aplikaci v budoucnu rozšiřovat.
   který bude v budoucnu aplikaci rozšiřovat, musí znát JavaScript pro vývoj frontendu, a proto jej použijeme i pro backend)
   - **TypeScript** (Zkomplikuje workflow a deployment, ale pomůže odhalit chyby v kódu.)
 - **React**
+- **Next.js**
 - **[React i18n](https://github.com/i18next/react-i18next)** (V budoucnu lze využít pro internacionalizaci)
 
 ## Backend
