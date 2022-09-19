@@ -59,9 +59,11 @@
 ## Deployment
 
 - Aplikace bude spouštěna v kontejneru.
+- Parametry serveru: (lze navýšit v případě potřeby)
+  - CPU: 2 jádra
+  - RAM: 4 GB
+  - HDD: volných 29 GB
 
 ## Monitoring
 
 - Bude k dispozici rozhraní pro monitorování aplikace.
-
-<!-- TODO: doplnit parametry serveru -->
