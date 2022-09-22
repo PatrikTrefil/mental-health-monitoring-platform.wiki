@@ -12,5 +12,6 @@
 
 ## Ostatní
 
+- [[Vzhled]]
 - [[Pravidla repozitáře]]
 - [[Relevantní zdroje]]
