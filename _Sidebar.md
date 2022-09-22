@@ -5,6 +5,7 @@
 - [[Specifikace]]
 - [[Tech stack]]
 - [[Architektura]]
+- [[Datový model]]
 
 ## Schůzky
 
