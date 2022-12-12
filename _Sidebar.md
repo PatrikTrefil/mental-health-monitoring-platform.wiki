@@ -14,5 +14,6 @@
 ## Ostatní
 
 - [[Vzhled]]
+- [[Bezpečnost]]
 - [[Pravidla repozitáře]]
 - [[Relevantní zdroje]]
