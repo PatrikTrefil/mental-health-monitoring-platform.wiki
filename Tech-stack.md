@@ -1,5 +1,3 @@
-# Tech stack
-
 Chceme volit populární nástroje, jelikož programátoři, kteří budou aplikaci
 v budoucnu rozšiřovat, je pravděpodobně budou znát. Zároveň také chceme
 co nejméně komplikovat workflow a deployment, abychom zbytečně nezvyšovali
@@ -16,16 +14,22 @@ nároky na programátory, kteří budou aplikaci v budoucnu rozšiřovat.
 - **React**
 - **Next.js**
 - **[React i18n](https://github.com/i18next/react-i18next)** (V budoucnu lze využít pro internacionalizaci)
+- **[Formio React](https://github.com/formio/react/tree/master)**
+- **[Redux](https://redux.js.org/)** - Používá Formio react
 
 ## Backend
 
 - **JavaScript/TypeScript**
 - **NodeJS**
-- **ExpressJS**
 - **Docker**
-- **[KeyCloak](https://www.keycloak.org/)** (management uživatelů)
-- **PostgreSQL** ([KeyCloak vyžaduje relační databázi](https://www.keycloak.org/server/db) pro ukládání dat o uživatelích)
-- **file system** (Ukládání dat o dotaznících)
-- **[express-session](https://www.npmjs.com/package/express-session)** (session management)
 - **nginx**
-- **[pm2](https://www.npmjs.com/package/pm2)** (NodeJS process manager, monitoring)
+- **[Formio](https://github.com/formio/formio)**
+- **MongoDB** - používá Formio
+
+## Tooling
+
+- **Prettier**
+- **ESLint**
+- **EditorConfig**
+- **Github Workflows**
+- **Docosaurus**
